@@ -14,8 +14,6 @@ import tempfile
 import json
 
 
-import utils.transport
-import utils.session
 def get_metadata(url):
     cmd = [
         "yt-dlp",
